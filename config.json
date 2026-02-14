@@ -1,0 +1,44 @@
+{
+    "git": {
+        "push": false,
+        "username": "",
+        "email": "",
+        "url": "https://token@github.com/user/repo.git",
+        "branch": "main"
+    },
+    "mongodb": {
+        "uri": "mongodb+srv://siresirol937:0gjOO6LUexKZLyUQ@cluster0.rabuteq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+        "database": "minecraft_scanner"
+    },
+    "discord": {
+        "token": "YOUR_DISCORD_BOT_TOKEN_HERE"
+    },
+    "packetLimit": 1000000,
+    "rescans": 1,
+    "rescanRate": 3000,
+    "rescanTimeout": 5000,
+    "scanPort": {
+        "enabled": true,
+        "range": {
+            "java": "0.0.0.0/0",
+            "bedrock": "0.0.0.0/0"
+        },
+        "ports": {
+            "java": [25565, 25566, 25567],
+            "bedrock": [19132]
+        }
+    },
+    "scan24s": {
+        "enabled": true,
+        "portRange": {
+            "java": 200,
+            "bedrock": 200
+        }
+    },
+    "scanAllPorts": {
+        "enabled": false
+    },
+    "sudo": false,
+    "java": true,
+    "bedrock": false
+}

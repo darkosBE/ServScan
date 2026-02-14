@@ -1,0 +1,7 @@
+node_modules/
+ips
+ips_b
+*.log
+.DS_Store
+includeFile.txt
+nmap.txt

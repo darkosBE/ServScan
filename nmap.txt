@@ -1,0 +1,6 @@
+# Nmap payload for Bedrock detection
+# This file contains UDP payloads for better Bedrock server detection
+
+# Minecraft Bedrock (19132)
+Probe UDP MCPE q|\x01\x00\x00\x00\x00\x00\x00\x00\x00\xff\xff\x00\xfe\xfe\xfe\xfe\xfd\xfd\xfd\xfd\x12\x34\x56\x78\x00\x00\x00\x00\x00\x00\x00\x00|
+ports 19132,19133

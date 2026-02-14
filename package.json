@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "mineflayer": "^4.20.0",
+    "mongodb": "^6.3.0",
+    "simple-git": "^3.28.0",
+    "varint": "^6.0.0"
+  }
+}
